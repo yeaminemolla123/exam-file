@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Monochrome UI</title>
+	<script src="https://cdn.tailwindcss.com"></script>
+	<style>
+		@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+		body {
+			font-family: 'Inter', sans-serif;
+			background-color: #f0f4f8;
+			/* A light shade of the base blue */
+		}
+	</style>
+</head>
+
+<body class="bg-gray-100 dark:bg-gray-900 transition-colors duration-500">
+	<div class="flex items-center justify-center min-h-screen p-4">
+		<div class="w-full max-w-2xl bg-white dark:bg-gray-800 rounded-2xl shadow-xl overflow-hidden">
+
+			<!-- Header Section -->
+			<div class="bg-blue-600 text-white p-6 md:p-8 rounded-t-2xl">
+				<h1 class="text-3xl font-bold mb-2">Project Dashboard</h1>
+				<p class="text-blue-200 text-sm">A clean and elegant monochrome design.</p>
+			</div>
+
+			<!-- Main Content Grid -->
+			<div class="p-6 md:p-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+
+				<!-- Progress Card -->
+				<div class="bg-blue-50 dark:bg-gray-700 p-6 rounded-xl shadow-md">
+					<div class="flex items-center justify-between mb-4">
+						<h2 class="text-lg font-semibold text-blue-900 dark:text-gray-200">Task Completion</h2>
+						<!-- Icon for Task Completion -->
+						<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-500 dark:text-gray-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M12 2v10M12 22v-4M4.93 4.93l7.07 7.07M19.07 4.93l-7.07 7.07M2 12h10M22 12h-4M4.93 19.07l7.07-7.07M19.07 19.07l-7.07-7.07" />
+						</svg>
+					</div>
+					<p class="text-4xl font-bold text-blue-700 dark:text-gray-100">75%</p>
+					<div class="w-full bg-blue-200 dark:bg-gray-600 rounded-full h-2.5 mt-4">
+						<div class="bg-blue-600 h-2.5 rounded-full" style="width: 75%;"></div>
+					</div>
+					<p class="text-xs text-blue-500 dark:text-gray-400 mt-2">
+						You're on track to meet your goals.
+					</p>
+				</div>
+
+				<!-- Members Card -->
+				<div class="bg-blue-50 dark:bg-gray-700 p-6 rounded-xl shadow-md">
+					<div class="flex items-center justify-between mb-4">
+						<h2 class="text-lg font-semibold text-blue-900 dark:text-gray-200">Team Members</h2>
+						<!-- Icon for Team Members -->
+						<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-500 dark:text-gray-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+							<circle cx="12" cy="7" r="4" />
+							<path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+							<path d="M16 3.13a4 4 0 0 1 0 7.75" />
+						</svg>
+					</div>
+					<p class="text-4xl font-bold text-blue-700 dark:text-gray-100">8</p>
+					<p class="text-xs text-blue-500 dark:text-gray-400 mt-2">
+						Active members on the project.
+					</p>
+				</div>
+
+				<!-- Recent Activity Card -->
+				<div class="md:col-span-2 bg-blue-50 dark:bg-gray-700 p-6 rounded-xl shadow-md">
+					<h2 class="text-lg font-semibold text-blue-900 dark:text-gray-200 mb-4">Recent Activity</h2>
+					<ul class="space-y-3">
+						<li class="p-3 bg-white dark:bg-gray-800 rounded-lg flex items-center justify-between shadow-sm">
+							<span class="text-blue-700 dark:text-gray-200">Document 'A' updated</span>
+							<span class="text-xs text-blue-500 dark:text-gray-400">10 mins ago</span>
+						</li>
+						<li class="p-3 bg-white dark:bg-gray-800 rounded-lg flex items-center justify-between shadow-sm">
+							<span class="text-blue-700 dark:text-gray-200">New task assigned to Jane</span>
+							<span class="text-xs text-blue-500 dark:text-gray-400">1 hour ago</span>
+						</li>
+					</ul>
+				</div>
+
+			</div>
+
+			<!-- Footer -->
+			<div class="bg-blue-100 dark:bg-gray-700 p-4 rounded-b-2xl flex items-center justify-center">
+				<span class="text-blue-600 dark:text-gray-300 text-sm">
+					Designed with a monochromatic palette.
+				</span>
+			</div>
+
+		</div>
+	</div>
+</body>
+
+</html>
